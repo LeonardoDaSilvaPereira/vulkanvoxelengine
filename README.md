@@ -17,6 +17,10 @@ compiled with:
 
 glslc chunk.comp -o chunk.comp.spv && xxd -i chunk.comp.spv > comp_spv.h && glslc shader.vert -o vert.spv && xxd -i vert.spv > vert_spv.h && glslc shader.frag -o frag.spv && xxd -i frag.spv > frag_spv.h && g++ -std=c++17 main.cpp     imgui/imgui.cpp imgui/imgui_draw.cpp imgui/imgui_tables.cpp imgui/imgui_widgets.cpp     imgui/backends/imgui_impl_glfw.cpp imgui/backends/imgui_impl_vulkan.cpp     -I. -Iimgui -Iimgui/backends -lvulkan -lglfw -o vulkan_voxel_engine
 
+on visual studio code
+
+
+
 but i'm pretty sure this requires an external thing to be installed, i just don't know WHAT.
 
 also it MIGHT still have opengl code? idk, good luck
